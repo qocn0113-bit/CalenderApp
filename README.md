@@ -3,4 +3,4 @@
 # API 명세서
 [API명세서](https://github.com/qocn0113-bit/CalenderApp/blob/main/date/API.md)
 # ERD
-https://github.com/qocn0113-bit/CalenderApp/blob/main/date/calender.png
+[ERD](https://github.com/qocn0113-bit/CalenderApp/blob/main/date/calender.png)
